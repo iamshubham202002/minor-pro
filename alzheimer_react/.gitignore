@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log
+
+# React build
+client/build/
+
+# Server uploads
+server/uploads/
+
+# Environment variables (keep secret!)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.h5
+venv/
+data/
+
+# OS
+.DS_Store
+Thumbs.db
